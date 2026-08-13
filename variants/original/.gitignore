@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Env / secrets
+.env
+.env.*
+*.pem
+
+# Logs
+*.log
+
+.vercel
+
+# Generated portfolio publishing ignores
+# Dependencies and environments
+node_modules/
+.venv/
+venv/
+env/
+.conda/
+site-packages/
+
+# Build outputs and caches
+dist/
+build/
+target/
+.next/
+out/
+.cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+.gradle/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets/credentials
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+*secret*
+*credential*

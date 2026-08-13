@@ -1,0 +1,11 @@
+fastapi
+mangum
+uvicorn
+pydantic
+numpy
+scikit-learn
+requests
+python-multipart
+joblib
+anthropic
+httpx
